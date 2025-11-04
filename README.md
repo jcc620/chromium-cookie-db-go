@@ -1,0 +1,1 @@
+# chromium-cookie-db-go
